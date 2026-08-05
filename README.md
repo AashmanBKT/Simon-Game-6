@@ -1,1 +1,1 @@
-# Simon-Game-6/
+# Simon-Game-6
